@@ -282,4 +282,41 @@ The Sahyadri simulation suite provides paired cosmological parameter variations 
 - [x] VVF derivative estimation with respect to HOD parameters.
 - [x] VVF derivative estimation with respect to cosmological parameters.
 - [x] Galaxy number density derivative estimation.
-- [x] Jackknife covariance estimation for V
+- [x] Jackknife covariance estimation for VVF percentiles.
+- [x] Joint covariance estimation for VVF and galaxy number density.
+- [x] Covariance conditioning and numerical stability analysis.
+- [x] Joint VVF and number density Fisher matrix construction.
+- [x] Fisher matrix eigenvalue and rank analysis.
+- [x] Conditional HOD and cosmological posterior construction.
+- [x] Joint constrained-eigenspace visualization.
+- [x] Correlation matrix and posterior corner plot generation.
+
+### Ongoing and Planned
+
+- [ ] Projected two-point correlation function derivative and covariance analysis.
+- [ ] Joint covariance estimation incorporating $w_p$, $n_g$, and VVF.
+- [ ] Fisher forecasts for $w_p+n_g$.
+- [ ] Combined Fisher forecasts for $w_p+n_g+\mathrm{VVF}$.
+- [ ] Comparison of posterior contour orientations and sizes across observable combinations.
+- [ ] Quantification of the complementary constraining power of VVF.
+- [ ] Investigation of parameter degeneracies and the impact of informative priors.
+- [ ] Improved covariance and derivative estimates using additional simulation realizations.
+
+## Dependencies
+
+The analysis primarily utilizes:
+
+- NumPy
+- SciPy
+- Astropy
+- Matplotlib
+- Corner
+- Sahyadri simulation and HOD utilities
+
+Large simulation files, temporary outputs, HPC job logs, and external simulation dependencies are maintained separately from the analysis repository.
+
+## Acknowledgements
+
+This project utilizes the Sahyadri N-body simulation suite and associated mock galaxy catalogue generation utilities.
+
+The analysis is being carried out in collaboration with researchers at the Inter-University Centre for Astronomy and Astrophysics (IUCAA) and the Tata Institute of Fundamental Research (TIFR).
