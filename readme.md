@@ -162,8 +162,7 @@ where $S=\mathrm{diag}(s_1,\ldots,s_9)$.
 The scaled Fisher matrix is therefore
 
 $$
-F_{\rm scaled}
-=
+F_{\rm scaled} =
 D_{\rm scaled}^{T}C^{-1}D_{\rm scaled}.
 $$
 
