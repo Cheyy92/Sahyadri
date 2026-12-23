@@ -1,0 +1,11 @@
+Starting array job 0
+Computing number-density derivative for: Om
+Initializing cosmological number-density derivative calculation
+Loading catalogues for Om...
+N_plus  = 364448
+N_minus = 315686
+ng_plus  = 0.045556
+ng_minus = 0.03946075
+dng/dOm = 0.19423996175908212
+Derivative saved to /mnt/home/project/csatsangi.chetan/projects/Derivatives/derivatives/cosmo/dng_dOm_rsd.fits
+Array job 0 completed.

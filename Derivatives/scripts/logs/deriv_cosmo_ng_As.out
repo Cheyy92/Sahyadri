@@ -1,0 +1,11 @@
+Starting array job 3
+Computing number-density derivative for: As
+Initializing cosmological number-density derivative calculation
+Loading catalogues for As...
+N_plus  = 344917
+N_minus = 334677
+ng_plus  = 0.043114625
+ng_minus = 0.041834625
+dng/dAs = 3049216.2561341566
+Derivative saved to /mnt/home/project/csatsangi.chetan/projects/Derivatives/derivatives/cosmo/dng_dAs_rsd.fits
+Array job 3 completed.

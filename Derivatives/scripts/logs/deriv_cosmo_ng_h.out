@@ -1,0 +1,11 @@
+Starting array job 2
+Computing number-density derivative for: h
+Initializing cosmological number-density derivative calculation
+Loading catalogues for h...
+N_plus  = 348372
+N_minus = 329880
+ng_plus  = 0.0435465
+ng_minus = 0.041235
+dng/dh = 0.034315617577197165
+Derivative saved to /mnt/home/project/csatsangi.chetan/projects/Derivatives/derivatives/cosmo/dng_dh_rsd.fits
+Array job 2 completed.

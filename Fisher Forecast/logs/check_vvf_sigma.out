@@ -1,0 +1,9 @@
+Starting VVF sigma diagnostic
+Working directory: /mnt/home/project/csatsangi.chetan/projects/Fisher Forecast
+Checking VVF variation for sigma
+Plus catalogue shape: (340319, 3)
+Minus catalogue shape: (340259, 3)
+Parameter: sigma
+Finite-difference step: 0.0035528179017610137
+Computing plus VVF...
+Building periodic cKDTree...
