@@ -295,10 +295,7 @@ The Sahyadri simulation suite provides paired cosmological parameter variations 
 - [ ] Joint covariance estimation incorporating $w_p$, $n_g$, and VVF.
 - [ ] Fisher forecasts for $w_p+n_g$.
 - [ ] Combined Fisher forecasts for $w_p+n_g+\mathrm{VVF}$.
-- [ ] Comparison of posterior contour orientations and sizes across observable combinations.
-- [ ] Quantification of the complementary constraining power of VVF.
-- [ ] Investigation of parameter degeneracies and the impact of informative priors.
-- [ ] Improved covariance and derivative estimates using additional simulation realizations.
+- [ ] Incorporating $w and O_k into cosmological parameters (After sims complete)$
 
 ## Dependencies
 
