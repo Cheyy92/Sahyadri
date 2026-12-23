@@ -68,14 +68,16 @@ Measurements are performed in both real space and redshift space.
 
 Numerical derivatives of VVF percentiles and galaxy number density are evaluated with respect to HOD and cosmological parameters using central finite differences:
 
-$$\frac{\partial O_i}{\partial \theta_j}
+$$
+\frac{\partial O_i}{\partial \theta_j}
 \simeq
 \frac{
 O_i(\theta_j+\Delta\theta_j)
 - O_i(\theta_j-\Delta\theta_j)
 }{
 2\Delta\theta_j
-}.$$
+}.
+$$
 
 HOD derivatives are evaluated using parameter variations of $\pm 2.5\%$ and $\pm 5\%$, while cosmological derivatives are obtained using the corresponding perturbed Sahyadri simulation boxes.
 
