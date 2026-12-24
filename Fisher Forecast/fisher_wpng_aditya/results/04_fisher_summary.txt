@@ -1,0 +1,37 @@
+Fisher forecast: w_p(r_p) + n_g   [NOT FINAL until the [CONFIRM] items below are resolved]
+==============================================================================
+status OK   rank 9/9   cond(F, unit-diagonal) 3.609e+03   cond(F_s) 7.512e+03   rank tol 8.41e-14
+data vector: 15 w_p bins (0.500-19.921 Mpc/h, pimax 40.0) + n_g ; N_JK=100; estimator=corrected; cross-cov=full; Hartlap=apply (h=0.8283); HOD step ±5%; As coordinate=As; wp source=cache_merge
+
+param        fiducial   sigma_marg sigma/scale   sigma_cond |dN|/sqrt(N)  notes
+alpha          1.1119   1.0075e-01      0.0906   6.2679e-03        27.16  
+kappa      8.9528e-05   1.1736e-05       0.131   3.3978e-06         0.16  derivative UNSTABLE (5% vs 2.5%); dn_g/dtheta within 3 sqrt(N+ + N-) (catalogue-pair noise scale)
+sigma        0.071056   5.4662e-03      0.0769   2.2658e-03         0.07  derivative UNSTABLE (5% vs 2.5%); dn_g/dtheta within 3 sqrt(N+ + N-) (catalogue-pair noise scale)
+logM1          12.453   7.3753e-02      0.0738   9.0116e-03        14.28  
+logMcut        11.154   3.6172e-02      0.0362   7.5052e-03        26.85  derivative CHECK (5% vs 2.5%)
+Om            0.31377   6.0353e-02       0.192   3.7976e-03        59.13  single step; delta [CONFIRM]
+ns             0.9649   1.3581e-01       0.141   1.6786e-02        38.91  single step; delta [CONFIRM]
+h              0.6736   1.6038e-01       0.238   1.0266e-02        22.45  single step; delta [CONFIRM]
+As         2.0989e-09   1.8494e-10      0.0881   6.4997e-11        12.42  single step; delta [CONFIRM]
+
+eigenvalues of the scaled Fisher matrix (descending); sigma_mode = 1/sqrt(lambda) in units of the parameter scale
+  1:  5.5316e+04  sigma_mode    0.00425  -0.74*alpha + -0.44*logMcut + +0.42*logM1
+  2:  1.7300e+04  sigma_mode     0.0076  -0.61*logMcut + +0.57*Om + +0.41*ns
+  3:  2.4118e+03  sigma_mode     0.0204  -0.54*Om + -0.50*logM1 + -0.36*logMcut
+  4:  2.0810e+03  sigma_mode     0.0219  -0.60*logM1 + -0.53*alpha + +0.37*logMcut
+  5:  1.1067e+03  sigma_mode     0.0301  +0.71*sigma + +0.47*kappa + -0.34*As
+  6:  2.2004e+02  sigma_mode     0.0674  -0.68*ns + +0.53*kappa + -0.33*logM1
+  7:  1.6028e+02  sigma_mode      0.079  +0.59*As + +0.52*sigma + -0.41*ns
+  8:  9.2019e+01  sigma_mode      0.104  +0.65*As + -0.47*h + +0.43*kappa
+  9:  7.3639e+00  sigma_mode      0.369  +0.63*h + -0.52*Om + +0.34*ns
+
+sigma_marg variants (same Fisher coordinates)
+  variant                                   alpha      kappa      sigma      logM1    logMcut         Om         ns          h         As
+  PRIMARY                               1.007e-01  1.174e-05  5.466e-03  7.375e-02  3.617e-02  6.035e-02  1.358e-01  1.604e-01  1.849e-10
+  hartlap=none                          9.169e-02  1.068e-05  4.975e-03  6.712e-02  3.292e-02  5.493e-02  1.236e-01  1.460e-01  1.683e-10
+  cross_cov=zero                        1.009e-01  1.179e-05  5.447e-03  7.402e-02  3.466e-02  6.023e-02  1.359e-01  1.607e-01  1.894e-10
+  wp_only                               1.006e-01  1.213e-05  9.293e-03  7.863e-02  6.890e-02  6.409e-02  1.351e-01  1.636e-01  2.690e-10
+  hod_step=2_5                          4.836e-02  5.805e-06  3.258e-03  3.606e-02  2.555e-02  2.678e-02  1.102e-01  8.792e-02  1.715e-10
+  fix_unstable(kappa,sigma)             4.012e-02        nan        nan  2.902e-02  2.843e-02  1.732e-02  7.468e-02  6.170e-02  1.667e-10
+
+[CONFIRM] / caveats: cosmology steps (config.COSMO_DELTA) unverified against the var_X simulations; n_g and w_p derivatives come from distinct stochastic catalogue realizations; jackknife columns (20 Mpc/h wide) cannot capture modes larger than the region; covariance is for a single 200 Mpc/h box (forecast errors scale with survey volume); Hartlap approximate; Gaussian-likelihood Fisher approximation; HOD parameters are defined at M_r=-18 only.
