@@ -1,0 +1,13 @@
+{
+ "catalogue accounting": "FileNotFoundError: [Errno 2] No such file or directory: 'results_shared/wp_fiducial_shared.npz'",
+ "jackknife mask (strict)": {
+  "n_regions": 100,
+  "min": 1872,
+  "max": 7950
+ },
+ "jackknife covariance + estimator": "FileNotFoundError: [Errno 2] No such file or directory: 'results_shared/wp_jackknife_shared_njn100.npz'",
+ "cache inventory": "CacheError: missing cache entries ['cosmo_As_minus', 'cosmo_As_plus', 'cosmo_Om_minus', 'cosmo_Om_plus', 'cosmo_h_minus']...",
+ "HOD derivatives reproduce": "FileNotFoundError: [Errno 2] No such file or directory: 'results_shared/wp_derivatives_hod.npz'",
+ "cosmology derivatives reproduce": "FileNotFoundError: [Errno 2] No such file or directory: 'results_shared/wp_derivatives_cosmo.npz'",
+ "Jacobian + derivative stability": "KeyError: 'hod'"
+}

@@ -1,0 +1,202 @@
+{
+ "rows": [
+  {
+   "param": "alpha",
+   "rel_diff_5_vs_2p5": 0.05293740557915785,
+   "sign_flip_fraction": 0.0,
+   "flag": "ok",
+   "max_abs_wp_plus_minus_over_jk_err_5pc": 6.16165998858718
+  },
+  {
+   "param": "kappa",
+   "rel_diff_5_vs_2p5": 1.6976482828375714,
+   "sign_flip_fraction": 0.6666666666666666,
+   "flag": "UNSTABLE",
+   "max_abs_wp_plus_minus_over_jk_err_5pc": 0.15809502904620837
+  },
+  {
+   "param": "sigma",
+   "rel_diff_5_vs_2p5": 1.2492746643444284,
+   "sign_flip_fraction": 0.4,
+   "flag": "UNSTABLE",
+   "max_abs_wp_plus_minus_over_jk_err_5pc": 0.10305941686654896
+  },
+  {
+   "param": "logM1",
+   "rel_diff_5_vs_2p5": 0.10927738882432032,
+   "sign_flip_fraction": 0.0,
+   "flag": "ok",
+   "max_abs_wp_plus_minus_over_jk_err_5pc": 1.3978083155817087
+  },
+  {
+   "param": "logMcut",
+   "rel_diff_5_vs_2p5": 0.21310545994409988,
+   "sign_flip_fraction": 0.0,
+   "flag": "CHECK",
+   "max_abs_wp_plus_minus_over_jk_err_5pc": 0.9911271269901729
+  },
+  {
+   "param": "Om",
+   "flag": "single-step (stability not assessable)",
+   "max_abs_wp_plus_minus_over_jk_err": 1.262951280156066
+  },
+  {
+   "param": "ns",
+   "flag": "single-step (stability not assessable)",
+   "max_abs_wp_plus_minus_over_jk_err": 0.8215586021069183
+  },
+  {
+   "param": "h",
+   "flag": "single-step (stability not assessable)",
+   "max_abs_wp_plus_minus_over_jk_err": 2.667340362069761
+  },
+  {
+   "param": "As",
+   "flag": "single-step (stability not assessable)",
+   "max_abs_wp_plus_minus_over_jk_err": 3.233431753121216
+  }
+ ],
+ "thresholds": {
+  "check": 0.2,
+  "unstable": 0.5,
+  "sign_flip_unstable": 0.25
+ },
+ "note": "heuristic flags; a flag is a question about the derivative, not a verdict",
+ "provenance": {
+  "timestamp_utc": "2026-10-30T02:03:44.982907+00:00",
+  "python": "3.10.9",
+  "numpy": "1.23.5",
+  "astropy": "5.1",
+  "scipy": "1.10.0",
+  "corrfunc_importable": "2.5.3",
+  "wp_source": "cache_merge",
+  "lbox": 200.0,
+  "pi_max": 40.0,
+  "njn": 100,
+  "fine_edges": [
+   0.5,
+   0.5426665211084315,
+   0.5889739062638554,
+   0.6392328414716996,
+   0.6937805245194093,
+   0.7529829273074614,
+   0.817237251231966,
+   0.8869745920925363,
+   0.9626628324048534,
+   1.0448097805230616,
+   1.1339665776330272,
+   1.230731395474698,
+   1.3357534496023589,
+   1.4497373551085972,
+   1.5734478540354422,
+   1.707714946189881,
+   1.8534394577874698,
+   2.0115990852852472,
+   2.1832549549532962,
+   2.369558742194501,
+   2.571760398377521,
+   2.791216537023926,
+   3.029399535614194,
+   3.2879074140785063,
+   3.5684745562492033,
+   3.8729833462074175,
+   4.203476797594542,
+   4.56217226062128,
+   4.951476298737475,
+   5.374000834773436,
+   5.832580674880616,
+   6.330292527843462,
+   6.870475647367019,
+   7.456754235833717,
+   8.093061759840886,
+   8.78366734065707,
+   9.53320439665624,
+   10.346701729898088,
+   11.229617265420769,
+   12.18787466961013,
+   13.22790309332581,
+   14.356680306429153,
+   15.581779513111673,
+   16.91142016211788,
+   18.35452309275899,
+   19.920770386703776,
+   21.62067032710481,
+   23.465627900884517,
+   25.468021317195888,
+   27.641285055436125,
+   29.999999999999996
+  ],
+  "rp_edges": [
+   0.5,
+   0.6392328414716996,
+   0.817237251231966,
+   1.0448097805230616,
+   1.3357534496023589,
+   1.707714946189881,
+   2.1832549549532962,
+   2.791216537023926,
+   3.5684745562492033,
+   4.56217226062128,
+   5.832580674880616,
+   7.456754235833717,
+   9.53320439665624,
+   12.18787466961013,
+   15.581779513111673,
+   19.920770386703776
+  ],
+  "fine_per_coarse": 3,
+  "hod_steps": {
+   "5": 0.05,
+   "2_5": 0.025
+  },
+  "hod_step_primary": "5",
+  "cosmo_delta_abs": {
+   "Om": 0.01569,
+   "ns": 0.048245,
+   "h": 0.03368,
+   "As": 2.0989e-10
+  },
+  "cosmo_delta_rel": {
+   "Om": 0.0500044459019779,
+   "ns": 0.05,
+   "h": 0.05,
+   "As": 0.0999998570681923
+  },
+  "fid_cosmo": {
+   "Om": 0.3137721,
+   "ns": 0.9649,
+   "h": 0.6736,
+   "As": 2.098903e-09
+  },
+  "as_coordinate": "As",
+  "paths": {
+   "repo_root": "/mnt/home/project/cgowari.aditya/Sahyadri",
+   "mask": "/mnt/home/project/cgowari.aditya/Sahyadri/JackKnife/rsd_results/gpos_jackknife_rsd_100.fits",
+   "cache": "/mnt/home/project/cgowari.aditya/jupy-codes/Mock_catalog_project/scripts_fisher_analysis/results_shared/cache",
+   "out": "/mnt/home/project/cgowari.aditya/jupy-codes/Mock_catalog_project/scripts_fisher_analysis/fisher_wpng_aditya/results"
+  },
+  "script_md5": {
+   "00_inspect_inputs.py": "c2c601fce8ed338338af4e2a5d2f57f4",
+   "01_compute_wp_jackknife.py": "7cf2598cf32952d67465e630eb572cf3",
+   "02_compute_wp_derivatives.py": "302fc42720f4842b582ed1beb4175be6",
+   "03_compute_ng_stats.py": "e7a89a25e8d19c0942d6da6f681bf454",
+   "04_fisher_wpng.py": "c7febf0a40e514da01e29cbfd80ef12e",
+   "05_corner_plot.py": "15645c45d00c360212f4e5f499058766",
+   "_fits_reader.py": "45b1cf21a3aa10cf7ef94afcfd85477a",
+   "config.py": "aaabc7a78dbf9dd411c1583e0c323f55",
+   "wpng_core.py": "3c2caa68bae42e36495b89684b0ea446",
+   "run_pipeline.sh": "2a79ad64d041e42f7ce59b3c88d80d5a"
+  },
+  "mask_file_md5": "59beaf8ed65d7dc78bc3ac72b7ccfce2",
+  "wp_shared_md5": "2293044b170e52a07c62e37720f016be",
+  "wp_cache_entry_provenance": [
+   {
+    "corrfunc": "2.5.3",
+    "estimator": "Corrfunc.theory.wp periodic natural estimator, unweighted, output_rpavg=True",
+    "hod_pipeline_md5": "ec858963ae65e534d5ffbddac727b1fa",
+    "schema": "wp_shared_v2"
+   }
+  ],
+  "wp_cache_entries_used": 28
+ }
+}
